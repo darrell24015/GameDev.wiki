@@ -1,3 +1,5 @@
 #Welcome to the GameDev wiki!#
 
-###I will be building some documentation of the Arduboy core libraries.###
+###Documentation of the Arduboy core libraries.###
+
+11/15/2015 - Under Construction.
