@@ -14,6 +14,7 @@
 
 * WIDTH 128
 * HEIGHT 64
+
 X and Y positions start at 0, so the bottom right corner of the screen is at is X = 127 and Y = 63
 
 ###Pixel###
