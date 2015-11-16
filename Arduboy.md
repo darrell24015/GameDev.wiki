@@ -4,7 +4,7 @@
 
 Arduboy - the Constructor
 
-##Functions##
+##Methods##
 
 * start()
 * display()
