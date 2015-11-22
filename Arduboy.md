@@ -33,3 +33,4 @@ Arduboy - the Constructor
 * drawChar(int16_t x, int16_t y, unsigned char c, uint8_t color, uint8_t bg, uint8_t size) - draws an ASCII character at a point
 * drawBitmap(int16_t x, int16_t y, const uint8_t *bitmap, int16_t w, int16_t h, uint16_t color) -
 Draws a bitmap from program memory to a specific X/Y location in white or black. This will be most commonly used for drawing sprites and other graphics on the screen.
+* drawSlowXYBitmap(int16_t x, int16_t y, const uint8_t *bitmap, int16_t w, int16_t h, uint16_t color) - alternative function to draw a bitmap
